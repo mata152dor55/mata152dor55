@@ -22,6 +22,8 @@
 - ☁️ AWS y Azure
 - ⚙️ Desarrollo móvil con .NET MAUI
 - 🕵️ Ciberseguridad (como hobby)
+- 🦀 Rust
+  
 
 <p align="center">
   <a href="mailto:santiagocolonio@gmail.com">
